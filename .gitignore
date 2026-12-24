@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+scholarcheck_test_packet_01/
+generate_all_tests.py
+test_packets/
+
+make_test_docs.py
