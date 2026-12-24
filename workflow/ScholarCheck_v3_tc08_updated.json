@@ -1,0 +1,290 @@
+{
+  "workflow": "ScholarCheck - University Scholarship Verification",
+  "ranAt": "2026-12-24T18:39:14.133Z",
+  "decision": {
+    "outcome": {
+      "status": "approve",
+      "title": "Passes every check",
+      "summary": "All 14 checks passed."
+    },
+    "rules": [
+      {
+        "id": "63pmkb1",
+        "label": "Extract - Application: student_name is the same name as Extract - Bonafide: student_name",
+        "status": "pass",
+        "detail": "Extract - Application: student_name (Aarav Sharma) and Extract - Bonafide: student_name (Aarav Sharma) are the same name: 100% alike, at least 85%."
+      },
+      {
+        "id": "l4zt4oq",
+        "label": "Extract - Application: student_name is the same name as Extract - Income: student_name",
+        "status": "pass",
+        "detail": "Extract - Application: student_name (Aarav Sharma) and Extract - Income: student_name (Aarav Sharma) are the same name: 100% alike, at least 85%."
+      },
+      {
+        "id": "5334fdp",
+        "label": "Extract - Application: student_name is the same name as Extract - Marksheet: student_name",
+        "status": "pass",
+        "detail": "Extract - Application: student_name (Aarav Sharma) and Extract - Marksheet: student_name (Aarav Sharma) are the same name: 100% alike, at least 85%."
+      },
+      {
+        "id": "hni3e9v",
+        "label": "Extract - Application: student_name is the same name as Fee Receipt: student_name",
+        "status": "pass",
+        "detail": "Extract - Application: student_name (Aarav Sharma) and Fee Receipt: student_name (Aarav Sharma) are the same name: 100% alike, at least 85%."
+      },
+      {
+        "id": "d8sn51p",
+        "label": "Extract - Application: student_name is the same name as Extract - Bank: account_holder_name",
+        "status": "pass",
+        "detail": "Extract - Application: student_name (Aarav Sharma) and Extract - Bank: account_holder_name (Aarav Sharma) are the same name: 100% alike, at least 85%."
+      },
+      {
+        "id": "75hvfyp",
+        "label": "Extract - Application: roll_number is the same name as Extract - Bonafide: roll_number",
+        "status": "pass",
+        "detail": "Extract - Application: roll_number (2026CS042) and Extract - Bonafide: roll_number (2026CS042) are the same name: 100% alike, at least 100%."
+      },
+      {
+        "id": "v6i9et7",
+        "label": "Extract - Application: roll_number is the same name as Extract - Marksheet: roll_number",
+        "status": "pass",
+        "detail": "Extract - Application: roll_number (2026CS042) and Extract - Marksheet: roll_number (2026CS042) are the same name: 100% alike, at least 100%."
+      },
+      {
+        "id": "xnvj6vs",
+        "label": "Extract - Application: roll_number is the same name as Fee Receipt: roll_number",
+        "status": "pass",
+        "detail": "Extract - Application: roll_number (2026CS042) and Fee Receipt: roll_number (2026CS042) are the same name: 100% alike, at least 100%."
+      },
+      {
+        "id": "0viq49r",
+        "label": "Extract - Application: institution_name is the same name as Extract - Bonafide: institution_name",
+        "status": "pass",
+        "detail": "Extract - Application: institution_name (SRM University-AP) and Extract - Bonafide: institution_name (SRM University-AP) are the same name: 100% alike, at least 85%."
+      },
+      {
+        "id": "vn343eh",
+        "label": "Extract - Income: expiry_date is after today",
+        "status": "pass",
+        "detail": "Extract - Income: expiry_date is 31/03/2027, after today (25/12/2026)."
+      },
+      {
+        "id": "dpoge9v",
+        "label": "Extract - Application: family_annual_income is at most Extract - Income: family_annual_income",
+        "status": "pass",
+        "detail": "Extract - Application: family_annual_income is 180,000, at most Extract - Income: family_annual_income (180,000)."
+      },
+      {
+        "id": "7dachva",
+        "label": "Extract - Application: claimed_fee_amount is at most Fee Receipt: fee_amount_paid",
+        "status": "pass",
+        "detail": "Extract - Application: claimed_fee_amount is 45,000, at most Fee Receipt: fee_amount_paid (45,000)."
+      },
+      {
+        "id": "kan0iiq",
+        "label": "Extract - Marksheet: result_status was read",
+        "status": "pass",
+        "detail": "Extract - Marksheet: result_status was read: FAIL."
+      },
+      {
+        "id": "n92zsvu",
+        "label": "Extract - Bank: ifsc_code was read",
+        "status": "pass",
+        "detail": "Extract - Bank: ifsc_code was read: SBIN0001234."
+      }
+    ],
+    "figures": []
+  },
+  "blocks": [
+    {
+      "id": "isxhb5t",
+      "title": "\tScholarship Application Form",
+      "type": "document",
+      "status": "done",
+      "facts": {
+        "is_expected": true,
+        "document_type": "Synthetic test data",
+        "reason": "The title explicitly labels it a 'SCHOLARSHIP APPLICATION FORM (SYNTHETIC TEST DATA)'."
+      },
+      "text": "{\n  \"is_expected\": true,\n  \"document_type\": \"Synthetic test data\",\n  \"reason\": \"The title explicitly labels it a 'SCHOLARSHIP APPLICATION FORM (SYNTHETIC TEST DATA)'.\"\n}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "d1g7j29",
+      "title": "Bonafide / Admission Certificate",
+      "type": "document",
+      "status": "done",
+      "facts": {
+        "is_expected": true,
+        "document_type": "Synthetic test data certificate",
+        "reason": "The header explicitly labels it a 'BONAFIDE / ADMISSION CERTIFICATE (SYNTHETIC TEST DATA)', and the footer notes it was generated synthetically for evaluation."
+      },
+      "text": "{\n  \"is_expected\": true,\n  \"document_type\": \"Synthetic test data certificate\",\n  \"reason\": \"The header explicitly labels it a 'BONAFIDE / ADMISSION CERTIFICATE (SYNTHETIC TEST DATA)', and the footer notes it was generated synthetically for evaluation.\"\n}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "y6kmij5",
+      "title": "Family Income Certificate",
+      "type": "document",
+      "status": "done",
+      "facts": {
+        "is_expected": true,
+        "document_type": "Synthetic test data certificate",
+        "reason": "The title explicitly labels it a 'FAMILY INCOME CERTIFICATE (SYNTHETIC TEST DATA)', confirming it is a family annual income certificate."
+      },
+      "text": "{\n  \"is_expected\": true,\n  \"document_type\": \"Synthetic test data certificate\",\n  \"reason\": \"The title explicitly labels it a 'FAMILY INCOME CERTIFICATE (SYNTHETIC TEST DATA)', confirming it is a family annual income certificate.\"\n}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "855d2la",
+      "title": "Previous Semester Marksheet",
+      "type": "document",
+      "status": "done",
+      "facts": {
+        "is_expected": true,
+        "document_type": "Synthetic test data marksheet",
+        "reason": "The title explicitly states 'PREVIOUS SEMESTER MARKSHEET (SYNTHETIC TEST DATA)' and the footer notes it was generated for evaluation."
+      },
+      "text": "{\n  \"is_expected\": true,\n  \"document_type\": \"Synthetic test data marksheet\",\n  \"reason\": \"The title explicitly states 'PREVIOUS SEMESTER MARKSHEET (SYNTHETIC TEST DATA)' and the footer notes it was generated for evaluation.\"\n}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "j9iz76g",
+      "title": "Fee Receipt",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "hribeh5",
+      "title": "Bank Account Proof",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "aqdmq56",
+      "title": "Extract - Application",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "Aarav Sharma",
+        "roll_number": "2026CS042",
+        "institution_name": "SRM University-AP",
+        "family_annual_income": 180000,
+        "claimed_fee_amount": 45000
+      },
+      "text": "{\"student_name\": \"Aarav Sharma\", \"roll_number\": \"2026CS042\", \"institution_name\": \"SRM University-AP\", \"family_annual_income\": 180000, \"claimed_fee_amount\": 45000}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "62yd98m",
+      "title": "Extract - Bonafide",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "Aarav Sharma",
+        "roll_number": "2026CS042",
+        "institution_name": "SRM University-AP",
+        "issue_date": "10/06/2026"
+      },
+      "text": "{\"student_name\": \"Aarav Sharma\", \"roll_number\": \"2026CS042\", \"institution_name\": \"SRM University-AP\", \"issue_date\": \"10/06/2026\"}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "m38cfww",
+      "title": "Extract - Marksheet",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "Aarav Sharma",
+        "roll_number": "2026CS042",
+        "cgpa_or_percentage": 4.2,
+        "result_status": "FAIL"
+      },
+      "text": "{\"student_name\": \"Aarav Sharma\", \"roll_number\": \"2026CS042\", \"cgpa_or_percentage\": 4.2, \"result_status\": \"FAIL\"}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "cav6tpq",
+      "title": "Extract - Income",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "Aarav Sharma",
+        "family_annual_income": 180000,
+        "issue_date": "01/04/2026",
+        "expiry_date": "31/03/2027"
+      },
+      "text": "{\"student_name\": \"Aarav Sharma\", \"family_annual_income\": 180000, \"issue_date\": \"01/04/2026\", \"expiry_date\": \"31/03/2027\"}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "9fhhb6o",
+      "title": "Fee Receipt",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "Aarav Sharma",
+        "roll_number": "2026CS042",
+        "fee_amount_paid": 45000,
+        "payment_date": "15/08/2026"
+      },
+      "text": "{\"student_name\": \"Aarav Sharma\", \"roll_number\": \"2026CS042\", \"fee_amount_paid\": 45000, \"payment_date\": \"15/08/2026\"}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "xs1usyf",
+      "title": "Extract - Bank",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "account_holder_name": "Aarav Sharma",
+        "ifsc_code": "SBIN0001234",
+        "bank_name": "State Bank of India (Synthetic)"
+      },
+      "text": "{\"account_holder_name\": \"Aarav Sharma\", \"ifsc_code\": \"SBIN0001234\", \"bank_name\": \"State Bank of India (Synthetic)\"}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ptyf28n",
+      "title": "Checks 1",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "qhlx7qo",
+      "title": "Scholarship Officer Review",
+      "type": "review",
+      "status": "done",
+      "facts": {
+        "approved": false,
+        "outcome": "reject",
+        "edited": []
+      },
+      "text": "",
+      "note": "Turned down by you. The blocks that follow “reject” take it from here.",
+      "error": null
+    }
+  ]
+}
