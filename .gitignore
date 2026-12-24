@@ -10,3 +10,5 @@ generate_all_tests.py
 test_packets/
 
 make_test_docs.py
+
+make_test_docs.py
