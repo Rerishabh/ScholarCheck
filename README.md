@@ -64,6 +64,8 @@ ScholarCheck uses **Patram 1.5** to automate document extraction and verificatio
 
 ## Workflow Architecture
 
+![ScholarCheck Patram 1.5 Workflow Architecture](assets/workflow-architecture.png)
+
 The workflow follows these stages:
 
 1. **Document Input:** Accepts the six scholarship documents.
