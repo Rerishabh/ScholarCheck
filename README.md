@@ -1,5 +1,16 @@
 # ScholarCheck
 
+
+![Patram](https://img.shields.io/badge/Patram-1.5-blue?style=flat&labelColor=333333)
+![BharatGen](https://img.shields.io/badge/BharatGen-Playground-orange?style=flat&labelColor=333333)
+![Track](https://img.shields.io/badge/Track%201-Paperwork%20on%20Autopilot-008080?style=flat&labelColor=333333)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white&labelColor=333333)
+![Test Cases](https://img.shields.io/badge/Test%20Cases-15%20Packets-2EA44F?style=flat&labelColor=333333)
+![Documents](https://img.shields.io/badge/Documents-6%20Types-6F42C1?style=flat&labelColor=333333)
+![Evaluation](https://img.shields.io/badge/Evaluation-CSV%20%26%20XLSX-F2C94C?style=flat&labelColor=333333)
+![GitHub](https://img.shields.io/badge/GitHub-ScholarCheck-181717?style=flat&logo=github&logoColor=white&labelColor=333333)
+
+
 ### Automated Indian University Scholarship Document Verification
 
 **Every document checked. Every discrepancy explained. No silent rejections.**
