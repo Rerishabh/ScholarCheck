@@ -1,0 +1,26 @@
+﻿Block,Kind,Field,Value
+'	Scholarship Application Form,Document,is_expected,true
+'	Scholarship Application Form,Document,document_type,Synthetic test data
+'	Scholarship Application Form,Document,reason,The title explicitly labels it a 'SCHOLARSHIP APPLICATION FORM (SYNTHETIC TEST DATA)'.
+Bonafide / Admission Certificate,Document,is_expected,true
+Bonafide / Admission Certificate,Document,document_type,Synthetic test data certificate
+Bonafide / Admission Certificate,Document,reason,"The header explicitly labels it a 'BONAFIDE / ADMISSION CERTIFICATE (SYNTHETIC TEST DATA)', and the footer notes it was generated synthetically for evaluation."
+Family Income Certificate,Document,is_expected,true
+Family Income Certificate,Document,document_type,Synthetic test data certificate
+Family Income Certificate,Document,reason,"The title explicitly labels it a 'FAMILY INCOME CERTIFICATE (SYNTHETIC TEST DATA)', confirming it is a family annual income certificate."
+Previous Semester Marksheet,Document,is_expected,false
+Previous Semester Marksheet,Document,document_type,Fee receipt
+Previous Semester Marksheet,Document,reason,"The title explicitly states 'FEE RECEIPT (SYNTHETIC TEST DATA)' and the footer notes it was generated for evaluation, not a marksheet."
+Extract - Application,Extract,student_name,Aarav Sharma
+Extract - Application,Extract,roll_number,2026CS042
+Extract - Application,Extract,institution_name,SRM University-AP
+Extract - Application,Extract,family_annual_income,180000
+Extract - Application,Extract,claimed_fee_amount,45000
+Extract - Bonafide,Extract,student_name,Aarav Sharma
+Extract - Bonafide,Extract,roll_number,2026CS042
+Extract - Bonafide,Extract,institution_name,SRM University-AP
+Extract - Bonafide,Extract,issue_date,10/06/2026
+Extract - Income,Extract,student_name,Aarav Sharma
+Extract - Income,Extract,family_annual_income,180000
+Extract - Income,Extract,issue_date,01/04/2026
+Extract - Income,Extract,expiry_date,31/03/2027
