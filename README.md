@@ -9,6 +9,12 @@
 ![Evaluation](https://img.shields.io/badge/Evaluation-CSV%20%26%20XLSX-F2C94C?style=flat&labelColor=333333)
 ![GitHub](https://img.shields.io/badge/GitHub-ScholarCheck-181717?style=flat&logo=github&logoColor=white&labelColor=333333)
 
+### Demo Video
+[![ScholarCheck Demo Video](https://img.youtube.com/vi/7W6iQKrg8b0/maxresdefault.jpg)](https://youtu.be/7W6iQKrg8b0)
+
+Watch the 2:54 walkthrough: https://youtu.be/7W6iQKrg8b0
+
+
 ### Automated Indian University Scholarship Document Verification
 
 **Every document checked. Every discrepancy explained. No silent rejections.**
